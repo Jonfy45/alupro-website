@@ -1,4 +1,4 @@
-# ALUPRO Glass Fabrication website
+# Facade Solution Glass Fabrication website
 
 A responsive, single-page website with language selection for English, Tamil, Telugu, Kannada, Hindi and Malayalam.
 
@@ -6,13 +6,13 @@ A responsive, single-page website with language selection for English, Tamil, Te
 This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. In the repository:
 1. Open **Settings → Pages**.
 2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow will deploy automatically on pushes to `main`. The site URL should be `https://jonfy45.github.io/alupro-website/`.
+3. The workflow will deploy automatically on pushes to `main`. The site URL should be `https://jonfy45.github.io/Facade Solution-website/`.
 
 ## Before public launch
-- Replace the bracketed contact details with ALUPRO's verified email, phone/WhatsApp and address.
+- Replace the bracketed contact details with Facade Solution's verified email, phone/WhatsApp and address.
 - Add the approved company profile, vision, mission and strategy.
 - Confirm the listed service offerings.
-- Replace illustrative stock photos with ALUPRO-owned or properly licensed project photos. Do not present sample imagery as completed ALUPRO work.
+- Replace illustrative stock photos with Facade Solution-owned or properly licensed project photos. Do not present sample imagery as completed Facade Solution work.
 - Add verified customer references and testimonials only with permission.
 - The enquiry form is currently a safe placeholder and does not transmit or store messages. Configure a trusted form service or a secure backend before claiming that enquiries are submitted online.
 - Translate any new/updated content in all six languages.
