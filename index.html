@@ -451,3 +451,22 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
 @media(max-width:760px){
  .brand-motto{font-size:12px;margin-top:3px}
 }
+
+/* Projected white 3D architectural lettering for the company motto */
+.brand-motto{
+  color:#fff!important;
+  font-family:'Manrope','Segoe UI',sans-serif;
+  font-weight:900;
+  letter-spacing:.055em;
+  text-shadow:
+    0 1px 0 #d9e5e8,
+    0 2px 0 #b8cbd0,
+    0 3px 0 #8faab2,
+    0 4px 0 #688892,
+    0 5px 0 rgba(34,75,88,.95),
+    0 7px 9px rgba(0,0,0,.48),
+    0 0 16px rgba(220,247,250,.24);
+  filter:drop-shadow(0 5px 5px rgba(0,0,0,.25));
+  transform:perspective(220px) rotateX(5deg);
+  transform-origin:left center;
+}
