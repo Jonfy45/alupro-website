@@ -46,6 +46,54 @@
 .specialist-grid .tile:nth-child(8){background-image:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85')}
 .specialist-grid .tile:nth-child(9){background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85')}
 @media(max-width:760px){#services .grid .tile,.specialist-grid .tile{min-height:200px}}
+
+/* Photo backgrounds for the remaining service and quality sections */
+#technical .detail-grid .tile,
+#technical .tech-wrap .tech-card,
+#quality .grid .tile{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;
+  background-size:cover;background-position:center;color:#fff;
+  border:1px solid #ffffff35;box-shadow:0 12px 30px #071d2b20;
+}
+#technical .detail-grid .tile::before,
+#technical .tech-wrap .tech-card::before,
+#quality .grid .tile::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,#071d2b20 0%,#071d2bdc 100%);
+  transition:background .25s ease;
+}
+#technical .detail-grid .tile:hover::before,
+#technical .tech-wrap .tech-card:hover::before,
+#quality .grid .tile:hover::before{
+  background:linear-gradient(180deg,#071d2b08 0%,#071d2bf0 100%);
+}
+#technical .detail-grid .tile h3,
+#technical .tech-wrap .tech-card h3,
+#quality .grid .tile h3{color:#fff;text-shadow:0 2px 10px #0008}
+#technical .detail-grid .tile p,
+#technical .tech-wrap .tech-card p,
+#technical .tech-wrap .tech-card li,
+#quality .grid .tile p{color:#f2f6f7;text-shadow:0 1px 5px #0008}
+#technical .detail-grid .tile:nth-child(1){background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(2){background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(3){background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(4){background-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(5){background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(6){background-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(7){background-image:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(8){background-image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=85')}
+#technical .detail-grid .tile:nth-child(9){background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85')}
+#technical .tech-wrap .tech-card:nth-child(1){background-image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=85')}
+#technical .tech-wrap .tech-card:nth-child(2){background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85')}
+#technical .tech-wrap .tech-card:nth-child(3){background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')}
+#technical .tech-wrap .tech-card:nth-child(4){background-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85')}
+#quality .grid .tile:nth-child(1){background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85')}
+#quality .grid .tile:nth-child(2){background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85')}
+#quality .grid .tile:nth-child(3){background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85')}
+@media(max-width:760px){
+  #technical .detail-grid .tile,#technical .tech-wrap .tech-card,#quality .grid .tile{min-height:205px}
+}
 </style>
 <style>
 /* Glass-style home button */
