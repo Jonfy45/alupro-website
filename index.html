@@ -282,6 +282,54 @@ nav a:hover,nav a:focus-visible{
 @media(max-width:760px){
  .brand-mainline .brand-motto{font-size:14px!important;white-space:normal}
 }
+
+/* Premium typography: Castellar brand wordmark and Imprint MT Shadow hero heading */
+.nav .brand{
+  font-family:"Castellar","Copperplate","Times New Roman",serif!important;
+  font-weight:700!important;
+  letter-spacing:2.2px!important;
+  color:#f7fcff!important;
+  text-shadow:
+    1px 1px 0 #789aa5,
+    2px 2px 0 #345766,
+    3px 4px 0 rgba(2,16,24,.78),
+    0 8px 15px rgba(0,0,0,.58),
+    0 0 14px rgba(194,231,239,.25)!important;
+  -webkit-box-reflect:below -5px linear-gradient(transparent 42%,rgba(220,245,250,.18));
+  text-decoration:none!important;
+}
+.nav .brand span{
+  color:#b8e2eb!important;
+  text-shadow:
+    1px 1px 0 #668d99,
+    2px 2px 0 #2d5361,
+    3px 4px 0 rgba(2,16,24,.8),
+    0 8px 15px rgba(0,0,0,.58)!important;
+}
+.hero h1{
+  font-family:"Imprint MT Shadow","Imprint MT Shadow Regular",Georgia,serif!important;
+  font-weight:400!important;
+  letter-spacing:-.025em!important;
+  line-height:1.08!important;
+  color:#f5fbff!important;
+  background:linear-gradient(180deg,#fff 0%,#e8f4f7 34%,#a9cbd4 62%,#f8fcfd 82%,#b6d0d7 100%)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  text-shadow:
+    1px 1px 0 rgba(255,255,255,.45),
+    2px 2px 0 rgba(24,69,84,.65),
+    3px 4px 0 rgba(5,25,36,.58),
+    0 8px 16px rgba(0,0,0,.42),
+    0 15px 28px rgba(0,0,0,.28)!important;
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.3)) drop-shadow(0 10px 13px rgba(0,0,0,.22))!important;
+  -webkit-box-reflect:below -7px linear-gradient(transparent 48%,rgba(225,245,250,.2));
+}
+@media(max-width:760px){
+ .nav .brand{-webkit-box-reflect:none}
+ .hero h1{-webkit-box-reflect:none}
+}
+
 </style>
 </head>
 <body>
