@@ -94,6 +94,36 @@
 @media(max-width:760px){
   #technical .detail-grid .tile,#technical .tech-wrap .tech-card,#quality .grid .tile{min-height:205px}
 }
+
+/* Refined dimensional headings and a soft architectural-glass header */
+.section h2{
+  font-size:clamp(25px,3.1vw,35px);
+  line-height:1.18;letter-spacing:-.45px;font-weight:850;
+  color:#173b4b;
+  text-shadow:1px 1px 0 #fff,2px 3px 0 rgba(30,97,117,.12),0 7px 18px rgba(16,43,58,.10);
+  background:linear-gradient(115deg,rgba(223,242,245,.82),rgba(255,255,255,.92) 58%,rgba(232,239,239,.72));
+  border:1px solid rgba(160,190,196,.42);
+  border-radius:12px;padding:12px 18px;
+  box-shadow:inset 0 1px 0 #fff,0 8px 22px rgba(16,43,58,.055);
+  display:inline-block;max-width:100%;
+}
+.callout h2{
+  font-size:clamp(25px,3.1vw,35px);line-height:1.18;
+  letter-spacing:-.45px;text-shadow:1px 1px 0 rgba(255,255,255,.35),2px 3px 0 rgba(0,0,0,.18),0 8px 20px rgba(0,0,0,.18);
+}
+.brand-wrap{min-width:0}
+.brand-mainline{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.header-language{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.lang{background:linear-gradient(145deg,#fff,#eaf3f4);color:var(--ink);border:1px solid #cbdde0;border-radius:999px;padding:9px 15px;font-weight:800;font-size:13px;box-shadow:inset 0 1px 0 #fff,0 4px 12px #102b3a12;cursor:pointer}
+.lang:focus{outline:2px solid #8fc6d0;outline-offset:2px}
+.brand-languages button{border-radius:999px;font-weight:800;padding:5px 10px;background:linear-gradient(145deg,#fff,#edf5f6);box-shadow:0 2px 7px #102b3a0b}
+@media(max-width:760px){
+ .brand-mainline{gap:9px;align-items:flex-start;flex-direction:column}
+ .header-language{font-size:10px}
+ .lang{padding:7px 11px;font-size:12px}
+ .brand-languages{max-width:100%}
+ .section h2,.callout h2{font-size:clamp(23px,6vw,29px);padding:10px 13px}
+}
 </style>
 <style>
 /* Glass-style home button */
@@ -104,8 +134,8 @@
 </style>
 </head>
 <body>
-<div class="top"><span id="topline">Façade • Glazing • Architectural aluminium</span><label><span id="language-label">Language</span> <select class="lang" id="language" aria-label="Choose language"><option value="en">English</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ml">മലയാളം</option></select></label></div>
-<header class="nav"><a class="home-nav-button" href="#home" aria-label="Home" title="Home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M3.8 14.1 16 4.2l12.2 9.9" stroke="#1e6175" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 12.1v14.2h17V12.1L16 5.3 7.5 12.1Z" fill="rgba(255,255,255,.48)" stroke="#1e6175" stroke-width="1.8" stroke-linejoin="round"/><path d="M13 26.2v-8.1h6v8.1" fill="rgba(143,198,208,.55)" stroke="#1e6175" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14.5h3.2M19 14.5h3" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg></a><div class="brand-wrap"><a class="brand" href="#home" style="text-decoration:none">FACADE <span>SOLUTIONS</span></a><div class="brand-languages" aria-label="Facade Solutions in different languages"><button type="button" data-brand-lang="en">Facade Solutions</button><button type="button" data-brand-lang="ta">ஃபசாட் சொல்யூஷன்</button><button type="button" data-brand-lang="te">ఫసాడ్ సొల్యూషన్</button><button type="button" data-brand-lang="kn">ಫಸಾಡ್ ಸೊಲ್ಯೂಷನ್</button><button type="button" data-brand-lang="hi">फसाड सॉल्यूशन</button><button type="button" data-brand-lang="ml">ഫസാഡ് സൊല്യൂഷൻ</button></div></div><nav><a href="#about" data-i="navAbout">About</a><a href="#services" data-i="navServices">Services</a><a href="#technical">Technical</a><a href="#projects">Projects</a><a href="#gallery" data-i="navGallery">Gallery</a><a href="#team" data-i="navTeam">Founders & Directors</a><a href="#clients" data-i="navClients">Clients & Testimonials</a><a href="#quality" data-i="navQuality">Quality & Value</a><a href="#contact" data-i="navContact">Contact</a></nav><a class="mobile" href="#contact">Contact ↓</a></header>
+<div class="top"><span id="topline">Façade • Glazing • Architectural aluminium</span></div>
+<header class="nav"><a class="home-nav-button" href="#home" aria-label="Home" title="Home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M3.8 14.1 16 4.2l12.2 9.9" stroke="#1e6175" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 12.1v14.2h17V12.1L16 5.3 7.5 12.1Z" fill="rgba(255,255,255,.48)" stroke="#1e6175" stroke-width="1.8" stroke-linejoin="round"/><path d="M13 26.2v-8.1h6v8.1" fill="rgba(143,198,208,.55)" stroke="#1e6175" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14.5h3.2M19 14.5h3" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg></a><div class="brand-wrap"><div class="brand-mainline"><a class="brand" href="#home" style="text-decoration:none">FACADE <span>SOLUTIONS</span></a><label class="header-language"><span id="language-label">Language</span><select class="lang" id="language" aria-label="Choose language"><option value="en">English</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ml">മലയാളം</option></select></label></div><div class="brand-languages" aria-label="Facade Solutions in different languages"><button type="button" data-brand-lang="en">Facade Solutions</button><button type="button" data-brand-lang="ta">ஃபசாட் சொல்யூஷன்</button><button type="button" data-brand-lang="te">ఫసాడ్ సొల్యూషన్</button><button type="button" data-brand-lang="kn">ಫಸಾಡ್ ಸೊಲ್ಯೂಷನ್</button><button type="button" data-brand-lang="hi">फसाड सॉल्यूशन</button><button type="button" data-brand-lang="ml">ഫസാഡ് സൊല്യൂഷൻ</button></div></div><nav><a href="#about" data-i="navAbout">About</a><a href="#services" data-i="navServices">Services</a><a href="#technical">Technical</a><a href="#projects">Projects</a><a href="#gallery" data-i="navGallery">Gallery</a><a href="#team" data-i="navTeam">Founders & Directors</a><a href="#clients" data-i="navClients">Clients & Testimonials</a><a href="#quality" data-i="navQuality">Quality & Value</a><a href="#contact" data-i="navContact">Contact</a></nav><a class="mobile" href="#contact">Contact ↓</a></header>
 <a class="home-whatsapp" href="https://wa.me/919940623174?text=Hello%20Facade Solutions!%20I%20scanned%20your%20QR%20code%20and%20would%20like%20to%20know%20more%20about%20your%20company%2C%20services%20and%20projects." target="_blank" rel="noopener" aria-label="Scan this QR code or open WhatsApp to contact Facade Solutions"><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=8&data=https%3A%2F%2Fwa.me%2F919940623174%3Ftext%3DHello%2520Facade Solutions!%2520I%2520scanned%2520your%2520QR%2520code%2520and%2520would%2520like%2520to%2520know%2520more%2520about%2520your%2520company%252C%2520services%2520and%2520projects." alt="Facade Solutions WhatsApp QR code"><strong>Scan to WhatsApp</strong></a>
 <main>
 <section class="hero" id="home"><div class="hero-inner"><div class="eyebrow" data-i="heroEyebrow">Engineering the building envelope.</div><h1 data-i="heroTitle">Façade, glazing & architectural aluminium solutions.</h1><p data-i="heroText">From concept and coordination to fabrication and installation, we bring practical site experience, dependable materials and a commitment to quality.</p><a class="btn" href="#contact" data-i="heroCta">Discuss your project</a></div></section>
