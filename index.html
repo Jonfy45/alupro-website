@@ -673,4 +673,32 @@ document.getElementById("year").textContent=new Date().getFullYear();
 document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();const to="facadesolutions4u@gmail.com";const subject=encodeURIComponent("Facade Solutions website enquiry");const body=encodeURIComponent("Name: "+document.getElementById("name").value+"\nEmail: "+document.getElementById("email").value+"\n\n"+document.getElementById("message").value);location.href="mailto:"+to+"?subject="+subject+"&body="+body;});
 </script>
 <script>document.querySelectorAll(".project-filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".project-filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");const f=b.dataset.filter;document.querySelectorAll(".project-card").forEach(c=>c.hidden=f!=="all"&&c.dataset.category!==f)}));</script>
+<style>
+
+/* Sleeker first-screen typography and tighter header spacing */
+.hero{min-height:440px;padding-top:54px;padding-bottom:54px}
+.hero h1{font-size:clamp(30px,4.4vw,54px);line-height:1.08;letter-spacing:-.7px;margin:11px 0 13px;max-width:680px}
+.hero p{font-size:16px;line-height:1.6}
+.hero .btn{margin-top:12px;padding:12px 19px}
+.nav{padding-top:10px!important;padding-bottom:10px!important}
+.brand-wrap{gap:2px!important}
+.brand-mainline{gap:12px!important;row-gap:5px!important}
+.brand-languages{margin-top:0!important;gap:5px!important}
+.brand-languages button{padding:3px 8px!important;font-size:10px!important}
+.brand-motto{margin-top:0!important;line-height:1.15!important}
+.header-stats{gap:7px!important}
+.header-stats>div{padding:6px 9px!important;gap:6px!important;border-radius:9px!important}
+.header-stats strong{font-size:21px!important}
+.header-stats span{font-size:9px!important}
+@media(max-width:760px){
+ .hero{min-height:390px;padding-top:42px;padding-bottom:42px}
+ .hero h1{font-size:clamp(29px,7vw,40px);line-height:1.1;margin:10px 0 12px}
+ .hero p{font-size:15px}
+ .nav{padding-top:9px!important;padding-bottom:9px!important}
+ .brand-mainline{gap:6px!important}
+ .brand-languages{margin-top:0!important}
+ .header-stats{margin-top:2px!important}
+}
+
+</style>
 </body></html>
