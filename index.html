@@ -171,6 +171,73 @@ nav a:hover,nav a:focus-visible,.mobile:hover{
  .mobile{display:inline-flex;margin-top:4px}
 }
 
+
+/* Sleek architectural header: deep glass-and-metal banner */
+.nav{
+ position:sticky;top:0;z-index:50;isolation:isolate;
+ background:
+  radial-gradient(ellipse at 18% 0%,rgba(91,158,174,.28),transparent 42%),
+  linear-gradient(112deg,#071d29 0%,#123b4a 48%,#0a2735 100%);
+ border-bottom:1px solid rgba(190,224,230,.24);
+ box-shadow:0 12px 32px rgba(5,24,34,.24);
+ padding-top:17px;padding-bottom:17px;
+}
+.nav::before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ opacity:.24;
+ background:repeating-linear-gradient(120deg,transparent 0 34px,rgba(255,255,255,.045) 35px,transparent 36px 72px);
+}
+.brand{color:#f5fbfc;text-shadow:0 2px 12px rgba(0,0,0,.24);letter-spacing:2.6px}
+.brand span{color:#9bd2dc}
+.brand-wrap{gap:9px}
+.brand-languages{
+ margin-top:1px;border-color:rgba(220,242,245,.25);
+ background:linear-gradient(110deg,rgba(255,255,255,.14),rgba(255,255,255,.07));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.17),0 5px 18px rgba(0,0,0,.12);
+ backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)
+}
+.brand-languages button{
+ color:#f4fbfc;border-color:rgba(220,242,245,.26);
+ background:linear-gradient(145deg,rgba(255,255,255,.19),rgba(255,255,255,.08));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 3px 8px rgba(0,0,0,.12)
+}
+.brand-languages button:hover,.brand-languages button:focus-visible{
+ color:#092b38;background:linear-gradient(145deg,#fff,#d8edf0);border-color:#b8dce1
+}
+nav{gap:8px}
+nav a{
+ color:#f2f9fa;border:1px solid rgba(216,239,242,.23);
+ border-radius:999px;padding:10px 15px;min-height:40px;
+ background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.07));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 11px rgba(0,0,0,.13);
+ backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);
+ font-size:12px;letter-spacing:.15px
+}
+nav a:hover,nav a:focus-visible{
+ color:#082b37;background:linear-gradient(145deg,#fff,#d9edf0);
+ border-color:rgba(255,255,255,.8);transform:translateY(-2px);
+ box-shadow:inset 0 1px 0 #fff,0 8px 18px rgba(0,0,0,.2)
+}
+.mobile{
+ color:#f2f9fa;border-color:rgba(216,239,242,.28);
+ background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.07));
+ border-radius:999px
+}
+@media(max-width:1100px) and (min-width:761px){
+ .nav{gap:14px}
+ nav{gap:6px}
+ nav a{padding:8px 11px;font-size:11px}
+}
+@media(max-width:760px){
+ .nav{padding-top:13px;padding-bottom:13px}
+ .brand{color:#f5fbfc}
+ .brand-languages{max-width:calc(100vw - 40px)}
+ .mobile{margin-top:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ nav a,.brand-languages button{transition:none}
+}
+
 </style>
 <style>
 /* Glass-style home button */
