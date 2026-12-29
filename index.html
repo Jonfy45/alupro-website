@@ -470,3 +470,41 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   transform:perspective(220px) rotateX(5deg);
   transform-origin:left center;
 }
+
+/* Keep the 3D motto alongside the company name in the top brand row */
+.brand-mainline{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  flex-wrap:wrap;
+  column-gap:22px;
+  row-gap:8px;
+}
+.brand-mainline .brand-motto{
+  display:inline-block;
+  flex:0 1 auto;
+  width:auto;
+  margin:0;
+  color:#fff!important;
+  font-family:'Manrope','Segoe UI',sans-serif;
+  font-size:clamp(12px,1.05vw,16px);
+  line-height:1.35;
+  font-weight:900;
+  letter-spacing:.045em;
+  white-space:nowrap;
+  text-shadow:
+    0 1px 0 #e5f0f2,
+    0 2px 0 #c3d5d9,
+    0 3px 0 #9bb6bd,
+    0 4px 0 #6e929c,
+    0 5px 0 #456d79,
+    0 7px 10px rgba(0,0,0,.55),
+    0 0 16px rgba(229,250,255,.28);
+  filter:drop-shadow(0 5px 5px rgba(0,0,0,.28));
+  transform:perspective(260px) rotateX(4deg);
+  transform-origin:left center;
+}
+@media(max-width:760px){
+ .brand-mainline{align-items:flex-start;flex-direction:column;gap:7px}
+ .brand-mainline .brand-motto{white-space:normal;font-size:13px}
+}
