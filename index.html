@@ -867,4 +867,36 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   -webkit-box-reflect:none!important;
 }
 </style>
+
+<style>
+/* Reference-matched title: reflect each word directly below itself.
+   Because words wrap naturally, each visual line receives its own reflection. */
+.hero h1{
+  display:block!important;
+  -webkit-box-reflect:none!important;
+}
+.hero h1 .hero-title-reflection{
+  display:inline!important;
+  -webkit-box-reflect:none!important;
+}
+.hero h1 .hero-reflect-word{
+  display:inline-block!important;
+  vertical-align:baseline;
+  white-space:nowrap;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  background:none!important;
+  -webkit-background-clip:border-box!important;
+  background-clip:border-box!important;
+  animation:none!important;
+  -webkit-box-reflect:below -3px linear-gradient(
+    to bottom,
+    rgba(255,255,255,.48) 0%,
+    rgba(235,246,249,.34) 28%,
+    rgba(220,238,242,.17) 60%,
+    rgba(210,232,238,.04) 88%,
+    transparent 100%
+  )!important;
+}
+</style>
 </body></html>
