@@ -790,4 +790,21 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   .hero h1 .hero-reflect-word{animation:none;background-position:48% 0}
 }
 </style>
+
+<style>
+/* Stronger, clean mirrored lettering under every word; original heading font is unchanged. */
+.hero h1 .hero-reflect-word{
+  display:inline-block!important;
+  vertical-align:baseline;
+  white-space:nowrap;
+  -webkit-box-reflect:below -3px linear-gradient(
+    to bottom,
+    rgba(255,255,255,.52) 0%,
+    rgba(225,246,250,.34) 34%,
+    rgba(220,242,246,.15) 65%,
+    rgba(220,242,246,0) 100%
+  )!important;
+  animation:none!important;
+}
+</style>
 </body></html>
