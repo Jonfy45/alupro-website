@@ -798,3 +798,18 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   -webkit-box-reflect:below 2px linear-gradient(112deg,rgba(255,255,255,.34) 0%,rgba(220,245,255,.22) 28%,rgba(255,255,255,.10) 52%,transparent 88%);
 }
 </style>
+
+<style>
+/* Match the eyebrow's mirrored-letter reflection, with a diagonal glass tint, on the main title */
+.hero h1{
+  -webkit-box-reflect:below -7px linear-gradient(112deg,
+    rgba(255,255,255,.30) 0%,
+    rgba(220,245,255,.22) 24%,
+    rgba(255,255,255,.12) 48%,
+    rgba(220,245,255,.06) 68%,
+    transparent 88%) !important;
+}
+.hero h1 .hero-title-reflection{
+  -webkit-box-reflect:none!important;
+}
+</style>
