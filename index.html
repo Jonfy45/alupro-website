@@ -764,19 +764,30 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
 </style>
 
 <style>
-/* Give every word in the multi-line hero title its own close, diagonal mirror reflection. */
+/* Each title word gets its own visible mirrored reflection directly beneath it. */
 .hero h1{-webkit-box-reflect:none!important}
+.hero h1 .hero-title-reflection{display:inline!important;-webkit-box-reflect:none!important}
 .hero h1 .hero-reflect-word{
   display:inline-block;
   white-space:nowrap;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+  background-image:linear-gradient(112deg,#fff 0%,#fff 34%,#bcecf5 47%,#fff 58%,#d9f7ff 68%,#fff 100%);
+  background-size:220% 100%;
+  background-position:100% 0;
+  -webkit-background-clip:text;
+  background-clip:text;
+  animation:heroDiagonalGlassShine 6s ease-in-out infinite;
   -webkit-box-reflect:below -5px linear-gradient(
     112deg,
-    rgba(255,255,255,.34) 0%,
-    rgba(220,245,255,.25) 28%,
-    rgba(255,255,255,.12) 55%,
-    transparent 88%
+    rgba(255,255,255,.42) 0%,
+    rgba(220,245,255,.30) 30%,
+    rgba(255,255,255,.13) 58%,
+    transparent 90%
   );
 }
-.hero h1 .hero-title-reflection{display:contents!important;-webkit-box-reflect:none!important}
+@media(prefers-reduced-motion:reduce){
+  .hero h1 .hero-reflect-word{animation:none;background-position:48% 0}
+}
 </style>
 </body></html>
