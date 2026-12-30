@@ -834,4 +834,37 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   -webkit-box-reflect:none!important;
 }
 </style>
+
+<style>
+/* Final hero reflection fix: ensure the title glyphs themselves are painted,
+   then reflect the complete heading as one mirrored block. */
+.hero h1{
+  display:inline-block!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  background:none!important;
+  -webkit-background-clip:border-box!important;
+  background-clip:border-box!important;
+  filter:drop-shadow(0 3px 10px rgba(0,0,0,.22));
+  -webkit-box-reflect:below -4px linear-gradient(
+    to bottom,
+    rgba(255,255,255,.48) 0%,
+    rgba(235,248,250,.32) 28%,
+    rgba(220,240,244,.16) 58%,
+    rgba(210,232,238,.04) 88%,
+    transparent 100%
+  )!important;
+}
+.hero h1 .hero-title-reflection,
+.hero h1 .hero-reflect-word,
+.hero h1 .facade-highlight{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  background:none!important;
+  -webkit-background-clip:border-box!important;
+  background-clip:border-box!important;
+  animation:none!important;
+  -webkit-box-reflect:none!important;
+}
+</style>
 </body></html>
