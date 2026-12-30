@@ -777,3 +777,15 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   ) !important;
 }
 </style>
+
+<style>
+/* Keep the title's mirrored lettering directly beneath the title, not over the paragraph */
+.hero h1{
+  display:table!important;
+  width:fit-content!important;
+  max-width:680px!important;
+  margin-bottom:58px!important;
+  -webkit-box-reflect:below 2px linear-gradient(112deg,rgba(255,255,255,.42) 0%,rgba(220,245,255,.22) 38%,rgba(255,255,255,.08) 64%,transparent 90%)!important;
+}
+@media(max-width:760px){.hero h1{margin-bottom:48px!important}}
+</style>
