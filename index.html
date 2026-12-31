@@ -908,4 +908,23 @@ document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDe
   -webkit-box-reflect: none !important;
 }
 </style>
+
+<style>
+/* Final override: keep the homepage hero title clean, with no mirrored reflection or animated glass shine. */
+.hero h1,
+.hero h1 *,
+.hero h1::before,
+.hero h1::after,
+.hero h1 *::before,
+.hero h1 *::after {
+  -webkit-box-reflect: none !important;
+  animation: none !important;
+  background-image: none !important;
+  background-color: transparent !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+}
+</style>
 </body></html>
